@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#20334a">
+  <meta name="description" content="Explore the Balmain English Learning Library and its collection of learning activities.">
+  <title>Learning Library | Balmain English</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #20334a;
+      --accent: #795b36;
+      --accent-dark: #614729;
+      --paper: #f5f3ed;
+      --surface: #fffefa;
+      --muted: #64707a;
+      --line: #d9d8d1;
+    }
+    * { box-sizing: border-box; }
+    html { min-height: 100%; }
+    body {
+      min-height: 100vh;
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 16px/1.5 "Segoe UI", Arial, sans-serif;
+    }
+    .shell { width: min(1080px, calc(100% - 40px)); margin-inline: auto; }
+    .masthead { background: var(--ink); color: #fff; border-bottom: 3px solid var(--accent); }
+    .masthead-inner {
+      min-height: 62px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; }
+    .brand-mark {
+      display: grid;
+      place-items: center;
+      width: 30px;
+      height: 30px;
+      border: 1px solid #aeb8c1;
+      color: #e8dfd0;
+      font: 1.05rem Georgia, serif;
+    }
+    .library-label { color: #d7dce1; font-size: .85rem; }
+    main { padding: clamp(32px, 6vw, 64px) 0 56px; }
+    .intro { max-width: 720px; margin-bottom: 28px; }
+    .eyebrow {
+      margin: 0 0 6px;
+      color: var(--accent);
+      font-size: .75rem;
+      font-weight: 800;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+    h1 {
+      margin: 0;
+      color: var(--ink);
+      font: 600 clamp(2rem, 5vw, 3rem)/1.1 Georgia, "Times New Roman", serif;
+      letter-spacing: -.025em;
+    }
+    .lede { margin: 12px 0 0; color: var(--muted); font-size: 1rem; }
+    h2 { margin: 0 0 14px; font-size: 1rem; }
+    .library-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      padding: 0;
+      margin: 0;
+      list-style: none;
+    }
+    .library-grid li { min-width: 0; }
+    .library-link {
+      display: flex;
+      min-height: 68px;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 16px 18px;
+      border: 1px solid var(--line);
+      border-radius: 4px;
+      background: var(--surface);
+      color: var(--ink);
+      font-weight: 700;
+      text-decoration: none;
+      transition: border-color .15s ease, background-color .15s ease, transform .15s ease;
+    }
+    .library-link:hover { border-color: #aa997f; background: #fdfbf6; transform: translateY(-1px); }
+    .library-link:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+    .arrow { flex: none; color: var(--accent-dark); font-size: 1.1rem; }
+    footer {
+      padding: 16px 0 22px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: .8rem;
+      text-align: center;
+    }
+    @media (max-width: 560px) {
+      .shell { width: calc(100% - 32px); }
+      .library-grid { grid-template-columns: 1fr; }
+      .library-link { min-height: 60px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <div class="brand"><span class="brand-mark" aria-hidden="true">B</span><span>Balmain English</span></div>
+      <div class="library-label">Learning Library</div>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="intro" aria-labelledby="page-title">
+      <p class="eyebrow">Study and practice</p>
+      <h1 id="page-title">Learning Library</h1>
+      <p class="lede">Choose a collection to explore its activities, worksheets, quizzes, and learning resources.</p>
+    </section>
+
+    <section aria-labelledby="collections-title">
+      <h2 id="collections-title">Explore the collections</h2>
+      <ul class="library-grid">
+        <li><a class="library-link" href="https://balmain-english.github.io/decisionmaker-general/"><span>Decision Maker — General</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+        <li><a class="library-link" href="https://balmain-english.github.io/decisionmaker-pro/"><span>Decision Maker — Professional</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+        <li><a class="library-link" href="https://balmain-english.github.io/discussions-and-dilemmas/"><span>Discussions and Dilemmas</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+        <li><a class="library-link" href="https://balmain-english.github.io/escape-games/"><span>Escape Games</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+        <li><a class="library-link" href="https://balmain-english.github.io/grammar/"><span>Grammar</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+        <li><a class="library-link" href="https://balmain-english.github.io/professional-challenges/"><span>Professional Challenges</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+        <li><a class="library-link" href="https://balmain-english.github.io/quizzes/"><span>Quizzes</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+        <li><a class="library-link" href="https://balmain-english.github.io/reading-worksheets/"><span>Reading Worksheets</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+        <li><a class="library-link" href="https://balmain-english.github.io/video-worksheets/"><span>Video Worksheets</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+        <li><a class="library-link" href="https://balmain-english.github.io/vocabulary/"><span>Vocabulary</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer><div class="shell">Balmain English · Learning Library</div></footer>
+</body>
+</html>
